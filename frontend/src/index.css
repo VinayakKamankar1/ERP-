@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "./styles/theme.css";
+
+@theme {
+  --font-serif: 'Times New Roman', Times, Georgia, serif;
+  --color-erp-bg: #f4f6f8;
+  --color-erp-surface: #ffffff;
+  --color-erp-surface-soft: #f7f9f8;
+  --color-erp-surface-muted: #edf1ef;
+  --color-erp-accent-soft: #dce7d8;
+  --color-erp-primary: #3a5a40;
+  --color-erp-primary-hover: #314d36;
+  --color-erp-accent: #588157;
+  --color-erp-text: #1b263b;
+  --color-erp-text-muted: #5d6b7f;
+  --color-erp-text-soft: #73808f;
+  --color-erp-border: #e5e7eb;
+  --color-erp-border-strong: #d5dde0;
+  --color-erp-danger-bg: #f2e1de;
+  --color-erp-danger-text: #8f5048;
+}

@@ -1,0 +1,15 @@
+export const API_ENDPOINTS = {
+  CSRF_COOKIE: '/sanctum/csrf-cookie',
+  LOGIN: '/login',
+  LOGOUT: '/logout',
+  USER: '/user',
+  SUPER_ADMIN_DASHBOARD_OVERVIEW: '/super-admin/dashboard/overview',
+  SUPER_ADMIN_USERS: '/super-admin/users',
+  ADMISSIONS: '/admissions',
+  ADMISSIONS_OVERVIEW: '/admissions/overview',
+  FACULTY: '/faculty',
+  FACULTY_OVERVIEW: '/faculty/overview',
+  FACULTY_OPTIONS: '/faculty/options',
+  FACULTY_ATTENDANCE: '/faculty/attendance',
+  HEALTH: '/v1/health',
+} as const
